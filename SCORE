@@ -1,0 +1,3 @@
+pip install playwright pillow requests
+playwright install chromium
+python main.py
